@@ -1,0 +1,11 @@
+.venv/
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+logs/
+*.log
+spikes/out/
+config.json
+test_backup/
